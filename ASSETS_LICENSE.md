@@ -4,7 +4,7 @@
 
 ## 1. 画师约稿表情包（`Nori_*.webp`）
 
-- **涉及文件**：`https://img.sqnori.com/stickers/Nori_idea.webp`、`Nori_love.webp`、`Nori_sparkle.webp` 等云纪 5 连拍表情包
+- **涉及文件**：`https://img.sqnori.com/stickers/Nori_idea.webp`、`Nori_love.webp` 等云纪 5 连拍表情包
 - **画师**：米画师 [@十一飒](https://www.mihuashi.com/profiles/368212)
 - **约稿人**：`@云纪`
 - **许可边界**：允许个人日常聊天用作表情包；**严禁用于 AI 训练 / 投喂 / 图生图、严禁偷设冒作个人 OC、严禁任何形式的商业用途**。
